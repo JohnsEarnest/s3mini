@@ -760,3 +760,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 Developing and maintaining s3mini (and other open-source projects) requires time and effort. If you find this library useful, please consider sponsoring its development. Your support helps ensure I can continue improving s3mini and other projects. Thank you!
 
 [![Become a Sponsor](https://img.shields.io/badge/💸_GitHub-Sponsor-ff69b4?logo=github&logoColor=white)](https://github.com/sponsors/good-lly)
+
+
+## Contributing
+All contributions are welcome.
+Please search open issues before creating a new one.
+Keep pull requests small and focused.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
